@@ -7,15 +7,15 @@
 
 import Foundation
 
-struct UtellyResult: Codable {
+struct UtellyResult: Codable, Hashable {
 	var collection: CollectionResult
 }
 
-struct CollectionResult: Codable {
+struct CollectionResult: Codable, Hashable {
 	var locations: [LocationsResult]
 }
 
-struct LocationsResult: Codable {
+struct LocationsResult: Codable, Hashable {
 	var display_name: String
 	var url: String
 }

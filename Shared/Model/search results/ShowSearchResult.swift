@@ -7,26 +7,30 @@
 
 import Foundation
 
-struct ShowSearchResult: Codable, Identifiable {
+struct ShowSearchResult: Codable, Hashable {
+	var show: ShowResult
+}
+
+struct ShowResult: Codable, Identifiable, Hashable {
 	var id: Int
 	var name: String
 	var status: String
-	var runtime: Int
+	var runtime: Int?
 	var averageRuntime: Int
 	var premiered: String
-	var summary: String
+	var summary: String?
 	var updated: Int
 	
 	var schedule: ScheduleResult
 	var externals: ExternalsResult
-	var image: ImageResult
+	var image: ImageResult?
 }
 
-struct ScheduleResult: Codable {
+struct ScheduleResult: Codable, Hashable {
 	var time: String
 	var days: [String]
 }
 
-struct ExternalsResult: Codable {
-	var imdb: String
+struct ExternalsResult: Codable, Hashable {
+	var imdb: String?
 }

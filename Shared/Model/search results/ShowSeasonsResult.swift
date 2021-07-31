@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct ShowSeasonsResult: Codable, Identifiable {
+struct ShowSeasonsResult: Codable, Identifiable, Hashable {
 	var id: Int
 	var number: Int
 	var name: String

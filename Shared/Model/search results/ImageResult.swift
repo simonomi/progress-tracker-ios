@@ -7,6 +7,6 @@
 
 import Foundation
 
-struct ImageResult: Codable {
+struct ImageResult: Codable, Hashable {
 	var medium: String
 }
