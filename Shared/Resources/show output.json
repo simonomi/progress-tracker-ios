@@ -1,0 +1,4894 @@
+[
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2019",
+    "episode": 10,
+    "episodeData": [
+      22,
+      18,
+      13,
+      15,
+      16
+    ],
+    "id": 321,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2003",
+    "status": "Ended",
+    "time": null,
+    "title": "Arrested Development"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2020",
+    "episode": 2,
+    "episodeData": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      16
+    ],
+    "id": 184,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": null,
+    "title": "BoJack Horseman"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2019",
+    "episode": 12,
+    "episodeData": [
+      7,
+      13,
+      13,
+      13,
+      16
+    ],
+    "id": 169,
+    "links": {},
+    "minutes": 22,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 3,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2008",
+    "status": "Ended",
+    "time": "22:00",
+    "title": "Breaking Bad"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2021",
+    "episode": 20,
+    "episodeData": [
+      22,
+      23,
+      23,
+      22,
+      22,
+      18,
+      13
+    ],
+    "id": 49,
+    "links": {},
+    "minutes": 16,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2013",
+    "status": "Running",
+    "time": "20:00",
+    "title": "Brooklyn Nine-Nine"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2018",
+    "episode": 4,
+    "episodeData": [
+      10
+    ],
+    "id": 30915,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/devilman-crybaby-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": null,
+    "title": "Devilman Crybaby"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12
+    ],
+    "id": 29096,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/kakegurui-episode-[e]"
+      ],
+      "Netflix": [
+        "https://www.netflix.com/watch/80175351"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2017",
+    "status": "Ended",
+    "time": "02:30",
+    "title": "Kakegurui"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays"
+    ],
+    "endYear": "2019",
+    "episode": 2,
+    "episodeData": [
+      12,
+      13
+    ],
+    "id": 18260,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/mob-psycho-100-episode-[e]"
+      ]
+    },
+    "minutes": 16,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2016",
+    "status": "Running",
+    "time": "23:00",
+    "title": "Mob Psycho 100"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": null,
+    "episode": 12,
+    "episodeData": [
+      16,
+      13,
+      13,
+      13,
+      12
+    ],
+    "id": 43,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 1,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2014",
+    "status": "Running",
+    "time": "20:00",
+    "title": "Outlander"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2018",
+    "episode": 10,
+    "episodeData": [
+      24,
+      24,
+      24
+    ],
+    "id": 18019,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false
+    ],
+    "runtime": 24,
+    "season": 2,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "01:35",
+    "title": "Saiki Kusuo no \u03a8 Nan"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      14,
+      12,
+      12
+    ],
+    "id": 150,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 2,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2011",
+    "status": "Ended",
+    "time": "21:00",
+    "title": "Shameless"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2020",
+    "episode": 2,
+    "episodeData": [
+      22,
+      22,
+      16,
+      22,
+      22,
+      22,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      20,
+      20
+    ],
+    "id": 19,
+    "links": {
+      "Soap2day": [
+        "https://soap2day.to/episode_[b64]i:[te+5277];[/b64].html"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 6,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2005",
+    "status": "Ended",
+    "time": "20:00",
+    "title": "Supernatural"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": null,
+    "episode": 4,
+    "episodeData": [
+      12,
+      13,
+      13,
+      13,
+      12,
+      10,
+      11,
+      10,
+      9
+    ],
+    "id": 30,
+    "links": {
+      "Soap2day": [
+        "https://soap2day.to/episode_[b64]i:[te+15658];[/b64].html"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 4,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2011",
+    "status": "Running",
+    "time": "22:00",
+    "title": "American Horror Story"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2008",
+    "episode": 2,
+    "episodeData": [
+      20,
+      20,
+      21
+    ],
+    "id": 555,
+    "links": {
+      "Soap2day": [
+        "https://soap2day.to/episode_[b64]i:[te+48116];[/b64].html"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2005",
+    "status": "Ended",
+    "time": "11:00",
+    "title": "Avatar: The Last Airbender"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2003",
+    "episode": 7,
+    "episodeData": [
+      13
+    ],
+    "id": 1643,
+    "links": {
+      "Soap2day": [
+        "https://soap2day.to/episode_[b64]i:[te+118946];[/b64].html"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2002",
+    "status": "Ended",
+    "time": null,
+    "title": "Clone High"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": null,
+    "episode": 1,
+    "episodeData": [
+      25,
+      25
+    ],
+    "id": 5276,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/code-geass-boukoku-no-akito--episode-[e]",
+        "https://www3.kissanime.so/anime/code-geass-fukkatsu-no-lelouch-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2006",
+    "status": "Ended",
+    "time": "17:00",
+    "title": "Code Geass"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2015",
+    "episode": 15,
+    "episodeData": [
+      25,
+      24,
+      22,
+      13,
+      13,
+      13
+    ],
+    "id": 318,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2009",
+    "status": "Ended",
+    "time": null,
+    "title": "Community"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2004",
+    "episode": 15,
+    "episodeData": [
+      51
+    ],
+    "id": 4297,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/fullmetal-alchemist-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2003",
+    "status": "Ended",
+    "time": null,
+    "title": "Fullmetal Alchemist"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2020",
+    "episode": 4,
+    "episodeData": [
+      12
+    ],
+    "id": 45787,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2020",
+    "status": "Ended",
+    "time": "23:00",
+    "title": "Interspecies Reviewers"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2019",
+    "episode": 16,
+    "episodeData": [
+      26,
+      48,
+      39,
+      39
+    ],
+    "id": 8287,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/jojo-no-kimyou-na-bouken-ougon-no-kaze-episode-[e]",
+        "https://www3.kissanime.so/anime/jojo-no-kimyou-na-bouken-stardust-crusaders-episode-[e]",
+        "https://www3.kissanime.so/anime/jojo-no-kimyou-na-bouken-diamond-wa-kudakenai-episode-[e]",
+        "https://www3.kissanime.so/anime/jojo-no-kimyou-na-bouken-stardust-crusaders---egypt-hen-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2012",
+    "status": "To Be Determined",
+    "time": "01:05",
+    "title": "JoJo's Bizarre Adventure"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2021",
+    "episode": 8,
+    "episodeData": [
+      12,
+      12
+    ],
+    "id": 40143,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen-episode-[e]",
+        "https://www3.kissanime.so/anime/kaguya-sama-wa-kokurasetai-tensai-tachi-no-renai-zunousen-[s]-episode-1"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "Running",
+    "time": "23:30",
+    "title": "Kaguya-sama: Love is War"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays",
+      "Tuesdays",
+      "Wednesdays",
+      "Thursdays",
+      "Fridays",
+      "Saturdays"
+    ],
+    "endYear": "2019",
+    "episode": 2,
+    "episodeData": [
+      35,
+      37
+    ],
+    "id": 20921,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 15,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "07:00",
+    "title": "Milo Murphy's Law"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2019",
+    "episode": 4,
+    "episodeData": [
+      10,
+      12,
+      10,
+      13
+    ],
+    "id": 1871,
+    "links": {
+      "Soap2day": [
+        "https://soap2day.to/episode_[b64]i:[te+18723];[/b64].html"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "22:00",
+    "title": "Mr. Robot"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      13,
+      13,
+      13
+    ],
+    "id": 4270,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "22:30",
+    "title": "Overlord"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2021",
+    "episode": 3,
+    "episodeData": [
+      25,
+      25
+    ],
+    "id": 14459,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/rezero-kara-hajimeru-isekai-seikatsu-episode-[e]",
+        "https://www3.kissanime.so/anime/rezero-kara-hajimeru-isekai-seikatsu-[snd]-season-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Running",
+    "time": "22:30",
+    "title": "Re: Zero"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2020",
+    "episode": 2,
+    "episodeData": [
+      13,
+      13,
+      13,
+      12,
+      14,
+      14
+    ],
+    "id": 1775,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "21:00",
+    "title": "Schitt's Creek"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2021",
+    "episode": 2,
+    "episodeData": [
+      24,
+      4,
+      24,
+      24
+    ],
+    "id": 8524,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/nanatsu-no-taizai-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Running",
+    "time": "17:55",
+    "title": "The Seven Deadly Sins"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 10773,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "00:55",
+    "title": "ERASED"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      7,
+      6
+    ],
+    "id": 82,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 1,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2011",
+    "status": "Ended",
+    "time": "21:00",
+    "title": "Game of Thrones"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      3
+    ],
+    "id": 374,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2014",
+    "status": "Running",
+    "time": "21:30",
+    "title": "Inside No. 9"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      12,
+      13
+    ],
+    "id": 4218,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/noragami-episode-[e]",
+        "https://www5.kissanime.so/anime/noragami-aragoto-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": "01:05",
+    "title": "Noragami"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2008",
+    "episode": 1,
+    "episodeData": [
+      13,
+      12,
+      12,
+      13,
+      10
+    ],
+    "id": 179,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 1,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2002",
+    "status": "Ended",
+    "time": "21:00",
+    "title": "The Wire"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      10,
+      10,
+      8
+    ],
+    "id": 1371,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 1,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2016",
+    "status": "Running",
+    "time": "21:00",
+    "title": "Westworld"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 17826,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/ange-vierge-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "01:30",
+    "title": "Ange Vierge"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 4928,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/angel-beats-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2010",
+    "status": "Ended",
+    "time": "14:00",
+    "title": "Angel Beats!"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      16
+    ],
+    "id": 37214,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "20:30",
+    "title": "Angels of Death"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2017",
+    "episode": 1,
+    "episodeData": [
+      25,
+      12
+    ],
+    "id": 5896,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2011",
+    "status": "Ended",
+    "time": "01:55",
+    "title": "Ao no Exorcist"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2011",
+    "episode": 1,
+    "episodeData": [
+      13,
+      13
+    ],
+    "id": 18473,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2010",
+    "status": "Ended",
+    "time": null,
+    "title": "Baka and Test: Summon the Beasts"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      24
+    ],
+    "id": 32851,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "00:55",
+    "title": "Banana Fish"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12
+    ],
+    "id": 43426,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/beastars-episode-[e]",
+        "https://www3.kissanime.so/anime/beastars-2nd-season-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 23,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "To Be Determined",
+    "time": "00:55",
+    "title": "Beastars"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2013",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 16858,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2013",
+    "status": "Ended",
+    "time": "01:00",
+    "title": "Beyond the Boundary"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2014",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 8253,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": "22:30",
+    "title": "Black Bullet"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      170
+    ],
+    "id": 31396,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2017",
+    "status": "Running",
+    "time": "18:25",
+    "title": "Black Clover"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays"
+    ],
+    "endYear": "2013",
+    "episode": 1,
+    "episodeData": [
+      10
+    ],
+    "id": 12946,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2013",
+    "status": "Ended",
+    "time": "01:00",
+    "title": "Blood Lad"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2011",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 12580,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/blood-c-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 22,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2011",
+    "status": "Ended",
+    "time": null,
+    "title": "Blood-C"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 5055,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "00:00",
+    "title": "Charlotte"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2017",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 29180,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2017",
+    "status": "Ended",
+    "time": "23:30",
+    "title": "Classroom of the Elite"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2001",
+    "episode": 1,
+    "episodeData": [
+      26
+    ],
+    "id": 1121,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "1998",
+    "status": "Ended",
+    "time": "17:00",
+    "title": "Cowboy Bebop"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": null,
+    "episode": 1,
+    "episodeData": [
+      22,
+      23,
+      20,
+      26,
+      23,
+      24,
+      24,
+      24,
+      24,
+      23,
+      22,
+      22,
+      22,
+      15,
+      10
+    ],
+    "id": 81,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 45,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2005",
+    "status": "Running",
+    "time": null,
+    "title": "Criminal Minds"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12
+    ],
+    "id": 10683,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "02:28",
+    "title": "Dagashi Kashi"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2013",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 5279,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2013",
+    "status": "Ended",
+    "time": "01:35",
+    "title": "Danganronpa: The Animation"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": null,
+    "episode": 1,
+    "episodeData": [
+      7,
+      21,
+      22,
+      30,
+      18,
+      12,
+      16,
+      21,
+      18,
+      23,
+      22,
+      21,
+      18,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "id": 84,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "1999",
+    "status": "Running",
+    "time": "21:30",
+    "title": "Family Guy"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2002",
+    "episode": 1,
+    "episodeData": [
+      14
+    ],
+    "id": 180,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 60,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2002",
+    "status": "Ended",
+    "time": "20:00",
+    "title": "Firefly"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2013",
+    "episode": 1,
+    "episodeData": [
+      20,
+      23,
+      22,
+      22,
+      13
+    ],
+    "id": 158,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2008",
+    "status": "Ended",
+    "time": "21:00",
+    "title": "Fringe"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2010",
+    "episode": 1,
+    "episodeData": [
+      64
+    ],
+    "id": 2071,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2009",
+    "status": "Ended",
+    "time": "17:00",
+    "title": "Fullmetal Alchemist: Brotherhood"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      49,
+      50,
+      51,
+      51,
+      51,
+      13,
+      51,
+      12,
+      13,
+      26
+    ],
+    "id": 4150,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2006",
+    "status": "To Be Determined",
+    "time": "01:35",
+    "title": "Gintama"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 2524,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "22:30",
+    "title": "God Eater"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 37215,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "02:25",
+    "title": "Grand Blue"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 10763,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "00:30",
+    "title": "Hai to Gensou no Grimgar"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2013",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 6306,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2013",
+    "status": "Ended",
+    "time": "22:00",
+    "title": "Hataraku Maou-sama!"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      6,
+      6,
+      6
+    ],
+    "id": 39177,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false
+    ],
+    "runtime": 27,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "To Be Determined",
+    "time": null,
+    "title": "Haunted"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2010",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 5306,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/highschool-of-the-dead-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2010",
+    "status": "Ended",
+    "time": "23:30",
+    "title": "Highschool of the Dead"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 42420,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 24,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "Ended",
+    "time": "22:30",
+    "title": "How Heavy Are the Dumbbells You Lift?"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12
+    ],
+    "id": 36968,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Running",
+    "time": "03:45",
+    "title": "How NOT to Summon a Demon Lord"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays",
+      "Tuesdays",
+      "Wednesdays",
+      "Thursdays",
+      "Fridays",
+      "Saturdays",
+      "Sundays"
+    ],
+    "endYear": "2014",
+    "episode": 1,
+    "episodeData": [
+      58,
+      78,
+      12
+    ],
+    "id": 1536,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2011",
+    "status": "Ended",
+    "time": "01:30",
+    "title": "Hunter x Hunter"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      7
+    ],
+    "id": 40020,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 23,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2020",
+    "status": "Ended",
+    "time": null,
+    "title": "I Am Not Okay With This"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 42666,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "Ended",
+    "time": "23:30",
+    "title": "If It's for My Daughter, I'd Even Defeat a Demon Lord"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 45557,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2020",
+    "status": "Running",
+    "time": "22:00",
+    "title": "Itai no wa Iya nano de B\u014dgyoryoku ni Kyokufuri Shitai to Omoimasu."
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 32967,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "22:30",
+    "title": "Ito Junji: Collection"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2010",
+    "episode": 1,
+    "episodeData": [
+      26
+    ],
+    "id": 12572,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2010",
+    "status": "Ended",
+    "time": "01:55",
+    "title": "Kaichou wa Maid-sama!"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2014",
+    "episode": 1,
+    "episodeData": [
+      24
+    ],
+    "id": 754,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2013",
+    "status": "Ended",
+    "time": "02:05",
+    "title": "Kill la Kill"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 33050,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "02:25",
+    "title": "Killing Bites"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2011",
+    "episode": 1,
+    "episodeData": [
+      25,
+      12
+    ],
+    "id": 16411,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2009",
+    "status": "Ended",
+    "time": "00:59",
+    "title": "Kimi ni Todoke"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2017",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 28675,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2017",
+    "status": "Ended",
+    "time": "21:30",
+    "title": "Made in Abyss"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 35214,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "01:55",
+    "title": "Magical Girl Site"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      26,
+      13
+    ],
+    "id": 5305,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": "00:30",
+    "title": "Mahouka Koukou no Rettousei"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2014",
+    "episode": 1,
+    "episodeData": [
+      12,
+      10
+    ],
+    "id": 5468,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2011",
+    "status": "Ended",
+    "time": "01:30",
+    "title": "Maken-Ki! Battling Venus"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2011",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 12629,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2011",
+    "status": "Ended",
+    "time": null,
+    "title": "Mayo Chiki!"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2012",
+    "episode": 1,
+    "episodeData": [
+      26
+    ],
+    "id": 14054,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2011",
+    "status": "Ended",
+    "time": "11:00",
+    "title": "Mirai Nikki"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      15,
+      11,
+      23,
+      13,
+      6
+    ],
+    "id": 4202,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2009",
+    "status": "Ended",
+    "time": "00:00",
+    "title": "Monogatari Series"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2017",
+    "episode": 1,
+    "episodeData": [
+      10,
+      10,
+      10
+    ],
+    "id": 2705,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false
+    ],
+    "runtime": 52,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": null,
+    "title": "Narcos"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 45743,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2020",
+    "status": "Running",
+    "time": "21:00",
+    "title": "Nekopara"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "1996",
+    "episode": 1,
+    "episodeData": [
+      26
+    ],
+    "id": 1925,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "1995",
+    "status": "Ended",
+    "time": "18:30",
+    "title": "Neon Genesis Evangelion"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      61,
+      74,
+      71,
+      119,
+      59,
+      132,
+      58,
+      172,
+      143,
+      88
+    ],
+    "id": 1505,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "1999",
+    "status": "Running",
+    "time": "09:30",
+    "title": "One Piece"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 18237,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "00:00",
+    "title": "Orange"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      24
+    ],
+    "id": 5014,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "01:29",
+    "title": "Ore Monogatari!!"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2006",
+    "episode": 1,
+    "episodeData": [
+      26
+    ],
+    "id": 4186,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2006",
+    "status": "Ended",
+    "time": null,
+    "title": "Ouran High School Host Club"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 6485,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 24,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "00:30",
+    "title": "Plastic Memories"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 47096,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2020",
+    "status": "Ended",
+    "time": "00:30",
+    "title": "Princess Connect! Re:Dive"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays",
+      "Tuesdays",
+      "Wednesdays",
+      "Thursdays",
+      "Fridays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      10
+    ],
+    "id": 36530,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": null,
+    "title": "Round Planet"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2010",
+    "episode": 1,
+    "episodeData": [
+      12,
+      14
+    ],
+    "id": 5731,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2008",
+    "status": "Ended",
+    "time": "23:30",
+    "title": "Sekirei"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12
+    ],
+    "id": 14411,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2013",
+    "status": "Ended",
+    "time": "00:01",
+    "title": "Senran Kagura"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12
+    ],
+    "id": 4092,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "22:00",
+    "title": "Seraph of the End: Vampire Reign"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 18236,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "23:00",
+    "title": "Servamp"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      22
+    ],
+    "id": 6605,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": null,
+    "title": "Shigatsu wa Kimi no Uso"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 5111,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "23:00",
+    "title": "Shimoseka"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2009",
+    "episode": 1,
+    "episodeData": [
+      25
+    ],
+    "id": 6601,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2008",
+    "status": "Ended",
+    "time": null,
+    "title": "Skip Beat!"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      13,
+      18,
+      17,
+      17,
+      14,
+      17,
+      15,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "id": 112,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "1997",
+    "status": "Running",
+    "time": "22:00",
+    "title": "South Park"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2009",
+    "episode": 1,
+    "episodeData": [
+      13,
+      12
+    ],
+    "id": 6608,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2008",
+    "status": "Ended",
+    "time": null,
+    "title": "Spice and Wolf"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2011",
+    "episode": 1,
+    "episodeData": [
+      24
+    ],
+    "id": 2051,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2011",
+    "status": "Ended",
+    "time": "02:05",
+    "title": "Steins Gate"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2007",
+    "episode": 1,
+    "episodeData": [
+      22
+    ],
+    "id": 34612,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": null,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2006",
+    "status": "Ended",
+    "time": null,
+    "title": "Sumomomo Momomo"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 42652,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 15,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "Running",
+    "time": "23:00",
+    "title": "Tejina-senpai"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2007",
+    "episode": 1,
+    "episodeData": [
+      27
+    ],
+    "id": 5421,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2007",
+    "status": "Ended",
+    "time": "11:00",
+    "title": "Tengen Toppa Gurren-Lagann"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      13,
+      16,
+      16,
+      13,
+      13,
+      13,
+      16
+    ],
+    "id": 6,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": "20:00",
+    "title": "The 100"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      24
+    ],
+    "id": 31395,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2017",
+    "status": "Ended",
+    "time": "01:30",
+    "title": "The Ancient Magus' Bride"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      10
+    ],
+    "id": 29191,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 58,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": null,
+    "title": "The Haunting of Hill House"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2014",
+    "episode": 1,
+    "episodeData": [
+      12,
+      14,
+      13,
+      13
+    ],
+    "id": 178,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2012",
+    "status": "Ended",
+    "time": "12:00",
+    "title": "The Legend of Korra"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": null,
+    "episode": 1,
+    "episodeData": [
+      12,
+      12
+    ],
+    "id": 39717,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 24,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "Running",
+    "time": "01:28",
+    "title": "The Quintessential Quintuplets"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2012",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 5464,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2012",
+    "status": "Ended",
+    "time": "13:35",
+    "title": "Tonari no Kaibutsu-kun"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2009",
+    "episode": 1,
+    "episodeData": [
+      25
+    ],
+    "id": 7557,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2008",
+    "status": "Ended",
+    "time": "09:20",
+    "title": "Toradora!"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": null,
+    "episode": 1,
+    "episodeData": [
+      10
+    ],
+    "id": 31732,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2020",
+    "status": "Running",
+    "time": null,
+    "title": "Upload"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      24
+    ],
+    "id": 42155,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "To Be Determined",
+    "time": "00:10",
+    "title": "Vinland Saga"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 34013,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "00:00",
+    "title": "Violet Evergarden"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      10,
+      10
+    ],
+    "id": 34522,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "Running",
+    "time": "22:00",
+    "title": "What We Do in the Shadows"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 41466,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 12,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "Ended",
+    "time": "01:05",
+    "title": "Why the Hell are You Here, Teacher!?"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      15
+    ],
+    "id": 46240,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 18,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2020",
+    "status": "Running",
+    "time": "12:00",
+    "title": "Xian Wang de Ri Chang Sheng Huo"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      13,
+      13,
+      12
+    ],
+    "id": 5465,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2013",
+    "status": "Ended",
+    "time": "01:58",
+    "title": "Yahari Ore no Seishun Love Come wa Machigatteiru."
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2007",
+    "episode": 1,
+    "episodeData": [
+      25
+    ],
+    "id": 6595,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2006",
+    "status": "Ended",
+    "time": null,
+    "title": "Yamato Nadeshiko Shichihenge"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2017",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 22852,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2017",
+    "status": "Ended",
+    "time": "22:00",
+    "title": "Youjo Senki: Saga of Tanya the Evil"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 33450,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "23:30",
+    "title": "citrus"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2017",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 25980,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2017",
+    "status": "Ended",
+    "time": "00:00",
+    "title": "sin Nanatsu no Taizai"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      25,
+      12,
+      22,
+      16
+    ],
+    "id": 919,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/shingeki-no-kyojin-episode-[e]",
+        "https://www3.kissanime.so/anime/shingeki-no-kyojin-season-2-episode-[e]",
+        "https://www3.kissanime.so/anime/shingeki-no-kyojin-season-3-episode-[e]",
+        "https://www3.kissanime.so/anime/shingeki-no-kyojin-the-final-season-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 5,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2013",
+    "status": "Running",
+    "time": "00:10",
+    "title": "Attack on Titan"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12,
+      14,
+      19
+    ],
+    "id": 18702,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 10,
+    "season": 5,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2016",
+    "status": "Running",
+    "time": null,
+    "title": "Camp Camp"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      26
+    ],
+    "id": 41469,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2019",
+    "status": "Running",
+    "time": "23:30",
+    "title": "Demon Slayer: Kimetsu no Yaiba"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      10,
+      10,
+      10
+    ],
+    "id": 30715,
+    "links": {
+      "Netflix": [
+        "https://www.netflix.com/watch/80095697"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false
+    ],
+    "runtime": 29,
+    "season": 4,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2018",
+    "status": "Running",
+    "time": null,
+    "title": "Disenchantment"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      24,
+      11
+    ],
+    "id": 42372,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/dr-stone-episode-[e]",
+        "https://www3.kissanime.so/anime/dr-stone-stone-wars-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 3,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2019",
+    "status": "Running",
+    "time": "22:30",
+    "title": "Dr. Stone"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12
+    ],
+    "id": 4201,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 3,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2015",
+    "status": "To Be Determined",
+    "time": "01:05",
+    "title": "One-Punch Man"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      11,
+      10,
+      10,
+      10
+    ],
+    "id": 216,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 5,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2013",
+    "status": "Running",
+    "time": "23:30",
+    "title": "Rick and Morty"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": null,
+    "endYear": null,
+    "episode": 1,
+    "episodeData": [
+      8,
+      8
+    ],
+    "id": 36795,
+    "links": {
+      "Soap2day": [
+        "https://soap2day.to/tv_aTo5MjY7.html"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 51,
+    "season": 3,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2019",
+    "status": "Running",
+    "time": null,
+    "title": "Sex Education"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      12,
+      11
+    ],
+    "id": 40147,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/yakusoku-no-neverland-episode-[e]",
+        "https://www3.kissanime.so/anime/yakusoku-no-neverland-2nd-season-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 3,
+    "seconds": 0,
+    "starred": true,
+    "startYear": "2019",
+    "status": "Ended",
+    "time": "00:55",
+    "title": "The Promised Neverland"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2014",
+    "episode": 1,
+    "episodeData": [
+      24
+    ],
+    "id": 2037,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": "23:55",
+    "title": "Akame Ga Kill!"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      22,
+      25
+    ],
+    "id": 4907,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 3,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "00:55",
+    "title": "Ansatsu Kyoushitsu"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      24
+    ],
+    "id": 33921,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "23:30",
+    "title": "Darling in the FranXX"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": null,
+    "episode": 1,
+    "episodeData": [
+      37
+    ],
+    "id": 40,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2006",
+    "status": "Ended",
+    "time": "13:00",
+    "title": "Death Note"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": null,
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 38610,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Running",
+    "time": "00:30",
+    "title": "Goblin Slayer"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      20,
+      20
+    ],
+    "id": 396,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 3,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2012",
+    "status": "Ended",
+    "time": "19:00",
+    "title": "Gravity Falls"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "id": 5304,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 5,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2012",
+    "status": "Ended",
+    "time": "23:00",
+    "title": "High School DxD"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      24
+    ],
+    "id": 1964,
+    "links": {
+      "Kissanime": [
+        "https://www3.kissanime.so/anime/kiseijuu-sei-no-kakuritsu-episode-[e]"
+      ]
+    },
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": null,
+    "title": "Kiseijuu"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Mondays"
+    ],
+    "endYear": "2010",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 12628,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 24,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2010",
+    "status": "Ended",
+    "time": "23:30",
+    "title": "Kiss x sis"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2017",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 28510,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2017",
+    "status": "Ended",
+    "time": "22:30",
+    "title": "Knight's & Magic"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2017",
+    "episode": 1,
+    "episodeData": [
+      10,
+      10
+    ],
+    "id": 10772,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 3,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "01:05",
+    "title": "Kono Subarashii Sekai ni Shukufuku o!"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2016",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 17948,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "00:30",
+    "title": "Masou Gakuen HxH"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2014",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 5470,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": "21:30",
+    "title": "No Game No Life"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2015",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 5153,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Ended",
+    "time": "23:00",
+    "title": "Rakudai Kishi no Cavalry"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2018",
+    "episode": 1,
+    "episodeData": [
+      13
+    ],
+    "id": 38180,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2018",
+    "status": "Ended",
+    "time": "02:15",
+    "title": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2020",
+    "episode": 2,
+    "episodeData": [
+      13,
+      13,
+      13,
+      14
+    ],
+    "id": 2790,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 5,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Ended",
+    "time": "20:30",
+    "title": "The Good Place"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2019",
+    "episode": 1,
+    "episodeData": [
+      25
+    ],
+    "id": 40140,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "Running",
+    "time": "22:00",
+    "title": "The Rising of the Shield Hero"
+  },
+  {
+    "_hours": 0,
+    "archived": false,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2014",
+    "episode": 1,
+    "episodeData": [
+      12
+    ],
+    "id": 8281,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": "01:40",
+    "title": "Trinity Seven: 7-nin no Masho Tsukai"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": [
+      "Mondays",
+      "Tuesdays",
+      "Wednesdays",
+      "Thursdays",
+      "Fridays"
+    ],
+    "endYear": "1998",
+    "episode": 2,
+    "episodeData": [
+      13
+    ],
+    "id": 6806,
+    "links": {
+      "Soap2day": [
+        "https://soap2day.to/tv_aToyODUxOw.html"
+      ]
+    },
+    "minutes": 9,
+    "openSeasons": [
+      false
+    ],
+    "runtime": 30,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "1993",
+    "status": "Ended",
+    "time": null,
+    "title": "Animaniacs"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": null,
+    "endYear": "2019",
+    "episode": 2,
+    "episodeData": [
+      3,
+      3,
+      6,
+      6,
+      3
+    ],
+    "id": 305,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 58,
+    "season": 4,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2011",
+    "status": "To Be Determined",
+    "time": null,
+    "title": "Black Mirror"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2021",
+    "episode": 4,
+    "episodeData": [
+      13,
+      25,
+      25,
+      25,
+      25
+    ],
+    "id": 13615,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 4,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2016",
+    "status": "Running",
+    "time": "17:30",
+    "title": "Boku no Hero Academia"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": [
+      "Wednesdays"
+    ],
+    "endYear": "2021",
+    "episode": 1,
+    "episodeData": [
+      13,
+      1
+    ],
+    "id": 23554,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2017",
+    "status": "Running",
+    "time": "00:00",
+    "title": "Miss Kobayashi's Dragon Maid"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": [
+      "Fridays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      24,
+      13,
+      24,
+      12,
+      13
+    ],
+    "id": 5027,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2015",
+    "status": "Running",
+    "time": "00:30",
+    "title": "Shokugeki no Souma"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": null,
+    "endYear": "2021",
+    "episode": 3,
+    "episodeData": [
+      8,
+      8
+    ],
+    "id": 38432,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 1,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2020",
+    "status": "To Be Determined",
+    "time": null,
+    "title": "Solar Opposites"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": [
+      "Saturdays"
+    ],
+    "endYear": "2020",
+    "episode": 1,
+    "episodeData": [
+      25,
+      24,
+      24,
+      23
+    ],
+    "id": 2059,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2012",
+    "status": "Running",
+    "time": "01:00",
+    "title": "Sword Art Online"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": [
+      "Sundays"
+    ],
+    "endYear": "2021",
+    "episode": 6,
+    "episodeData": [
+      6,
+      13,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      22
+    ],
+    "id": 73,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 60,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2010",
+    "status": "Running",
+    "time": "21:00",
+    "title": "The Walking Dead"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": [
+      "Thursdays"
+    ],
+    "endYear": "2018",
+    "episode": 5,
+    "episodeData": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "id": 1440,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "runtime": 25,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2014",
+    "status": "Ended",
+    "time": "23:55",
+    "title": "Tokyo Ghoul"
+  },
+  {
+    "_hours": 0,
+    "archived": true,
+    "completions": 0,
+    "days": [
+      "Tuesdays"
+    ],
+    "endYear": "2021",
+    "episode": 3,
+    "episodeData": [
+      9,
+      10
+    ],
+    "id": 42424,
+    "links": {},
+    "minutes": 0,
+    "openSeasons": [
+      false,
+      false
+    ],
+    "runtime": 30,
+    "season": 2,
+    "seconds": 0,
+    "starred": false,
+    "startYear": "2019",
+    "status": "Running",
+    "time": "20:00",
+    "title": "Two Sentence Horror Stories"
+  }
+]
