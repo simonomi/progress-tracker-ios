@@ -23,6 +23,7 @@ struct Episode: Hashable, Codable, Identifiable, Comparable {
 	
 	//	var image: Image
 	
+	
 	static func < (lhs: Episode, rhs: Episode) -> Bool {
 		if lhs.season == rhs.season {
 			return lhs.number < rhs.number

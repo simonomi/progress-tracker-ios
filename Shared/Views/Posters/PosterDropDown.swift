@@ -52,11 +52,16 @@ struct PosterDropDown: View {
 				
 				Spacer(minLength: 5)
 				if !show.isComplete() {
-					let rewatches = show.completions > 0 ? "Rewatch \(show.completions), " : ""
-					let season = show.episodeData.count > 1 ? "Season \(show.season) / \(show.episodeData.count) , " : ""
-					let episode = "Episode \(show.episode) / \(show.episodeData[show.season - 1])"
+//					let rewatches = show.completions > 0 ? "Rewatch \(show.completions), " : ""
+//					let season = show.episodeData.count > 1 ? "Season \(show.season) / \(show.episodeData.count) , " : ""
+//					let episode = "Episode \(show.episode) / \(show.episodeData[show.season - 1])"
+//
+//					Text(rewatches + season + episode)
+//						.offset(x: -5)
+//						.padding(.leading, 5)
+//						.fixedSize(horizontal: true, vertical: false)
 					
-					Text(rewatches + season + episode)
+					Text("TK progress here")
 						.offset(x: -5)
 						.padding(.leading, 5)
 						.fixedSize(horizontal: true, vertical: false)

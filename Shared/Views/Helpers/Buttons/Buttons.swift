@@ -18,8 +18,8 @@ struct Buttons: View {
     var body: some View {
 		HStack(alignment: .center) {
 			PlayButton(show: show)
-			Spacer()
-			TimeButton(show: show)
+//			Spacer()
+//			TimeButton(show: show)
 			Spacer()
 			ArchiveButton(show: show, list: list)
 			Spacer()

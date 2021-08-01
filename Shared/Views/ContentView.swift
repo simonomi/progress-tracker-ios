@@ -19,11 +19,11 @@ struct ContentView: View {
 	
     var body: some View {
 		TabView {
-			PosterView()
-				.tabItem {
-					Label("Poster", systemImage: "square.grid.2x2")
-				}
-				.tag(Tab.poster)
+//			PosterView()
+//				.tabItem {
+//					Label("Poster", systemImage: "square.grid.2x2")
+//				}
+//				.tag(Tab.poster)
 			
 			SearchView()
 				.tabItem {

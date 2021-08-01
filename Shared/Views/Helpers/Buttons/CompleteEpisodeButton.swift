@@ -21,18 +21,18 @@ struct CompleteEpisodeButton: View {
 		Button(action: {
 			UIImpactFeedbackGenerator(style: .soft).impactOccurred()
 			
-			if modelData.shows[showIndex].completeEpisode() {
-				DispatchQueue.main.asyncAfter(
-					deadline: DispatchTime.now() + 0.1
-				) {
-					withAnimation(.easeInOut) {
-						list!.scrollTo(
-							show.id,
-							anchor: .topTrailing
-						)
-					}
-				}
-			}
+//			if modelData.shows[showIndex].completeEpisode() {
+//				DispatchQueue.main.asyncAfter(
+//					deadline: DispatchTime.now() + 0.1
+//				) {
+//					withAnimation(.easeInOut) {
+//						list!.scrollTo(
+//							show.id,
+//							anchor: .topTrailing
+//						)
+//					}
+//				}
+//			}
 		}) {
 			Image(systemName: show.isComplete() ? "arrow.counterclockwise.circle.fill" : "checkmark.circle.fill")
 				.foregroundColor(.green)

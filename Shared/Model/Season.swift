@@ -15,8 +15,10 @@ struct Season: Hashable, Codable, Identifiable, Comparable {
 	var archived: Bool
 	var starred: Bool
 	var unfolded: Bool
+	var episodes: [Episode]
 	
 //	var image: Image
+	
 	
 	static func < (lhs: Season, rhs: Season) -> Bool {
 		return lhs.number < rhs.number

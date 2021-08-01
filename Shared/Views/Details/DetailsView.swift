@@ -55,7 +55,7 @@ struct DetailsView: View {
 					
 					VStack(spacing: 0) {
 						VStack(alignment: .leading, spacing: 5) {
-							if show.startYear != nil {
+							if show.startDate != "" {
 								HStack(spacing: 5) {
 									Image(systemName: "clock.arrow.circlepath")
 										.resizable()
@@ -64,11 +64,11 @@ struct DetailsView: View {
 									
 									switch show.status {
 										case "Running":
-											Text("\(show.startYear!) - Now")
+											Text("\(show.startDate) - Now")
 												.font(.title2)
 										default:
-											if show.endYear != nil {
-												Text("\(show.startYear!) - \(show.endYear!)\(show.status == "Ended" ? "" : "?")")
+											if show.endDate != "" {
+												Text("\(show.startDate) - \(show.endDate)\(show.status == "Ended" ? "" : "?")")
 													.font(.title2)
 											}
 									}
@@ -76,18 +76,18 @@ struct DetailsView: View {
 								.frame(height: detailHeight)
 							}
 							
-							if show.status == "Running" && show.days != nil && show.time != nil {
+							if show.status == "Running" {
 								HStack(spacing: 5) {
 									Image(systemName: "calendar")
 										.resizable()
 										.frame(width: 54, height: 50)
 										.padding(.horizontal, 3)
 									
-									VStack(alignment: .leading) {
-										Text(scheduleOf(show))
-										Text(show.time!)
-									}
-									.font(.title2)
+//									VStack(alignment: .leading) {
+//										Text(scheduleOf(show))
+//										Text(show.time!)
+//									}
+//									.font(.title2)
 								}
 								.frame(height: detailHeight)
 							}
@@ -133,16 +133,16 @@ struct DetailsView: View {
 		}
 	}
 	
-	func scheduleOf(_ show: Show) -> String {
-		var days = show.days!
-		
-		if days.count < 3 {
-			return days.joined(separator: " and ")
-		} else {
-			days[days.count - 1] = "and " + days[days.count - 1]
-			return days.joined(separator: ", ")
-		}
-	}
+//	func scheduleOf(_ show: Show) -> String {
+//		var days = show.days!
+//
+//		if days.count < 3 {
+//			return days.joined(separator: " and ")
+//		} else {
+//			days[days.count - 1] = "and " + days[days.count - 1]
+//			return days.joined(separator: ", ")
+//		}
+//	}
 }
 
 struct DetailsView_Previews: PreviewProvider {

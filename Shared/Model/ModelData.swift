@@ -8,7 +8,8 @@
 import Foundation
 
 final class ModelData: ObservableObject {
-	@Published var shows: [Show] = load("show output.json")
+//	@Published var shows: [Show] = load("show output.json")
+	@Published var shows: [Show] = []
 	
 	func sort() {
 		self.shows = self.shows.sorted()

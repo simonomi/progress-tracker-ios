@@ -12,12 +12,12 @@ struct SeasonList: View {
 	
     var body: some View {
 		VStack(spacing: 5) {
-			ForEach(show.episodeData.indices) { seasonIndex in
+			ForEach(show.episodeData.indices) { index in
 				VStack(spacing: 5) {
 					Button(action: {
 						UIImpactFeedbackGenerator(style: .soft).impactOccurred()
 						withAnimation {
-							show.openSeasons[seasonIndex].toggle()
+							show.episodeData[index].unfolded.toggle()
 						}
 					}) {
 						ZStack {
@@ -41,14 +41,14 @@ struct SeasonList: View {
 							)
 							
 							HStack {
-								Text("Season \(seasonIndex + 1)")
+								Text("Season \(show.episodeData[index].number)")
 									.font(.largeTitle)
 								Spacer()
 								Image(systemName: "control")
 									.resizable()
 									.frame(width: 30, height: 20)
-									.rotationEffect(show.openSeasons[seasonIndex] ? .degrees(180) : .zero)
-									.animation(.easeInOut, value: show.openSeasons)
+									.rotationEffect(show.episodeData[index].unfolded ? .degrees(180) : .zero)
+									.animation(.easeInOut, value: show.episodeData[index].unfolded)
 							}
 							.padding(15)
 						}
@@ -58,8 +58,8 @@ struct SeasonList: View {
 					.cornerRadius(15)
 					.zIndex(1)
 					
-					if show.openSeasons[seasonIndex] {
-						EpisodeList(show: show, seasonIndex: seasonIndex)
+					if show.episodeData[index].unfolded {
+						EpisodeList(show: show, season: show.episodeData[index])
 							.transition(.move(edge: .top))
 							.zIndex(0)
 					}

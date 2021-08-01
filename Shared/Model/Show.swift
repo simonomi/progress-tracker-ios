@@ -19,8 +19,8 @@ struct Show: Hashable, Codable, Identifiable, Comparable {
 	var runtime: Int?
 	var averageRuntime: Int
 	
-//	var startDate:
-//	var endDate: 
+	var startDate: String = ""
+	var endDate: String = ""
 	
 	var archived: Bool
 	var starred: Bool
@@ -33,6 +33,7 @@ struct Show: Hashable, Codable, Identifiable, Comparable {
 	var image: Image {
 		Image(String(id))
 	}
+	
 	
 	static func < (lhs: Show, rhs: Show) -> Bool {
 		return  lhs.id < rhs.id

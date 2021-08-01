@@ -28,13 +28,15 @@ struct ListView: View {
 				ScrollViewReader { list in
 					List {
 						ForEach(categories, id: \.self) { category in
-							Section(header: CustomHeader(category: category)) {
-								ForEach(modelData.shows.filter{$0.getState() == category}.sorted()) { show in
-									NavigationLink(
-										destination: DetailsView(show: show)
-											.navigationBarTitle("", displayMode: .inline)
-									) {
-										ListRow(show: show, list: list)
+							if modelData.shows.filter{$0.getState() == category}.count > 0 {
+								Section(header: CustomHeader(category: category)) {
+									ForEach(modelData.shows.filter{$0.getState() == category}.sorted()) { show in
+										NavigationLink(
+											destination: DetailsView(show: show)
+												.navigationBarTitle("", displayMode: .inline)
+										) {
+											ListRow(show: show, list: list)
+										}
 									}
 								}
 							}

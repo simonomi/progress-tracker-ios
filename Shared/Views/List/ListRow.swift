@@ -36,12 +36,13 @@ struct ListRow: View {
 //					.foregroundColor(titleColor)
 				
 				if !show.isComplete() {
-					let rewatches = show.completions > 0 ? "Rewatch \(show.completions), " : ""
-					let season = show.episodeData.count > 1 ? "Season \(show.season) / \(show.episodeData.count), " : ""
-					let episode = "Episode \(show.episode) / \(show.episodeData[show.season - 1])"
-					
-					Text(rewatches + season + episode)
-						.foregroundColor(.secondary)
+//					let rewatches = show.completions > 0 ? "Rewatch \(show.completions), " : ""
+//					let season = show.episodeData.count > 1 ? "Season \(show.season) / \(show.episodeData.count), " : ""
+//					let episode = "Episode \(show.episode) / \(show.episodeData[show.season - 1])"
+//
+//					Text(rewatches + season + episode)
+//						.foregroundColor(.secondary)
+					Text("TK progress here")
 				}
 				
 				Spacer()

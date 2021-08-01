@@ -11,15 +11,15 @@ struct EpisodeList: View {
 	@State private var flipped: [Bool] = [true, true, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]
 	
 	var show: Show
-	var seasonIndex: Int
+	var season: Season
 	
     var body: some View {
 		VStack(spacing: 5) {
-			ForEach(0..<show.episodeData[seasonIndex]) { episodeIndex in
+			ForEach(season.episodes.indices) { index in
 				ZStack(alignment: .leading) {
 					Button(action: {
 						UIImpactFeedbackGenerator(style: .soft).impactOccurred()
-						flipped[episodeIndex].toggle()
+//						season.episodes[index].completions += 1
 					}) {
 						ZStack {
 							LinearGradient(
@@ -42,10 +42,10 @@ struct EpisodeList: View {
 							)
 							
 							HStack {
-								Text("Episode \(episodeIndex + 1)")
+								Text("Episode \(season.episodes[index].number + 1)")
 									.font(.title)
 								Spacer()
-								Image(systemName: flipped[episodeIndex] ? "checkmark.circle.fill" : "circle")
+								Image(systemName: season.episodes[index].completions > 0 ? "checkmark.circle.fill" : "circle")
 									.resizable()
 									.frame(width: 30, height: 30)
 							}
@@ -66,7 +66,7 @@ struct EpisodeList: View {
 struct EpisodeList_Previews: PreviewProvider {
     static var previews: some View {
 		ScrollView {
-			EpisodeList(show: ModelData().shows[0], seasonIndex: 0)
+			EpisodeList(show: ModelData().shows[0], season: ModelData().shows[0].episodeData[0])
 		}
     }
 }
