@@ -10,13 +10,6 @@ import Foundation
 final class ModelData: ObservableObject {
 	@Published var shows: [Show] = load("show output.json")
 	
-	var categories: [String: [Show]] {
-		Dictionary(
-			grouping: shows,
-			by: { $0.getState() }
-		)
-	}
-	
 	func sort() {
 		self.shows = self.shows.sorted()
 	}

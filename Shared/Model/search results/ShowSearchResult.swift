@@ -9,11 +9,22 @@ import Foundation
 
 struct ShowSearchResult: Codable, Hashable {
 	var show: ShowResult
+	
+//	func getShow() -> Show {
+//		return Show(
+//			id: show.id,
+//			name: show.name,
+//			status: show.status
+//		)
+//	}
 }
 
 struct ShowResult: Codable, Identifiable, Hashable {
 	var id: Int
 	var name: String
+	var type: String
+	var language: String
+	var genres: [String]
 	var status: String
 	var runtime: Int?
 	var averageRuntime: Int
